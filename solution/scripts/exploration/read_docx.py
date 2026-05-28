@@ -2,7 +2,7 @@ import zipfile
 import xml.etree.ElementTree as ET
 import os
 
-docx_path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', 'problem', 'A题讲义.docx'))
+docx_path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..', 'problem', 'A题讲义.docx'))
 z = zipfile.ZipFile(docx_path)
 xml_content = z.read('word/document.xml')
 root = ET.fromstring(xml_content)

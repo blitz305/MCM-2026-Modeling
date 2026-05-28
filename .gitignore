@@ -13,13 +13,14 @@
 !problem/
 !problem/**
 
-# Python source code.
-!src/
-!src/**
-!scripts/
-!scripts/**/*.py
-!tools/
-!tools/*.py
+# Solution source code.
+!solution/
+!solution/src/
+!solution/src/**
+!solution/scripts/
+!solution/scripts/**/*.py
+!solution/tools/
+!solution/tools/*.py
 
 # Exclude generated Python caches even inside whitelisted source dirs.
 __pycache__/
