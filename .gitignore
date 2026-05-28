@@ -1,0 +1,26 @@
+# Ignore everything by default.
+*
+
+# Keep directory traversal enabled for whitelist rules below.
+!*/
+
+# Repository essentials.
+!README.md
+!requirements.txt
+!.gitignore
+
+# Problem statement files.
+!题目/
+!题目/**
+
+# Python source code.
+!*.py
+!src/
+!src/**
+!AI_tool/
+!AI_tool/*.py
+
+# Exclude generated Python caches even inside whitelisted source dirs.
+__pycache__/
+*.py[cod]
+*$py.class
