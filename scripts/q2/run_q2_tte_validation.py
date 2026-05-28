@@ -26,7 +26,7 @@ plt.rcParams['font.sans-serif'] = ['SimHei', 'Microsoft YaHei', 'DejaVu Sans']
 plt.rcParams['axes.unicode_minus'] = False
 
 # 输出目录
-OUTPUT_DIR = Path("E:/MCM/output/q2_tte_validation")
+OUTPUT_DIR = Path(__file__).resolve().parents[2] / "output" / "q2_tte_validation"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # ============================================================================

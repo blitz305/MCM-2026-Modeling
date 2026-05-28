@@ -23,7 +23,7 @@ from scipy import stats
 plt.rcParams['font.sans-serif'] = ['SimHei', 'Microsoft YaHei', 'DejaVu Sans']
 plt.rcParams['axes.unicode_minus'] = False
 
-OUTPUT_DIR = Path("E:/MCM/output/q2_power_validation")
+OUTPUT_DIR = Path(__file__).resolve().parents[2] / "output" / "q2_power_validation"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # ============================================================================

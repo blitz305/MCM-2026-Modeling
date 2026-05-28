@@ -10,15 +10,16 @@
 !.gitignore
 
 # Problem statement files.
-!题目/
-!题目/**
+!problem/
+!problem/**
 
 # Python source code.
-!*.py
 !src/
 !src/**
-!AI_tool/
-!AI_tool/*.py
+!scripts/
+!scripts/**/*.py
+!tools/
+!tools/*.py
 
 # Exclude generated Python caches even inside whitelisted source dirs.
 __pycache__/

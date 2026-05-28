@@ -19,7 +19,7 @@ Time-to-Empty预测与不确定性量化
 
 import sys
 import os
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', 'src')))
 
 import numpy as np
 from scipy.integrate import solve_ivp

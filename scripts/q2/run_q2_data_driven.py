@@ -14,7 +14,7 @@ Q2 数据驱动场景定义与TTE验证
 
 import sys
 import os
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', 'src')))
 
 import numpy as np
 import pandas as pd
@@ -37,7 +37,7 @@ plt.rcParams['axes.unicode_minus'] = False
 # ============================================================================
 
 DATA_ROOT = Path(r"E:\MCM\新数据\android_daily_use\A dataset from the daily use of features in Android devices")
-OUTPUT_DIR = Path(r"E:\MCM\output\q2_data_driven")
+OUTPUT_DIR = Path(__file__).resolve().parents[2] / "output" / "q2_data_driven"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 

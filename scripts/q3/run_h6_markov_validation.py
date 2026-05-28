@@ -15,7 +15,7 @@ H6假设验证：一阶 vs 二阶马尔可夫链对比
 
 import sys
 import os
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', 'src')))
 
 import numpy as np
 import matplotlib.pyplot as plt
